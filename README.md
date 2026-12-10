@@ -115,7 +115,8 @@ Most carbon figures for AI use are estimates built from energy models and grid f
 - [Institut du Numerique Responsable](https://institutnr.org/) - French institute for responsible digital practice.
 - [Data for Good](https://dataforgood.fr/) - French volunteer collective that co-organised the Frugal AI Challenge.
 - [Sustainable AI Group](https://sustainableaigroup.com/) - Research group behind the CLEER dashboard.
-- [GreenOps / FinOps Foundation](https://www.finops.org/) - Community on cloud financial management, increasingly covering AI cost.
+- [FinOps Foundation](https://www.finops.org/) - Community on cloud financial management, increasingly covering AI cost.
+- [Algoritmos Verdes](https://algoritmosverdes.gob.es/) - Spanish government programme on energy-efficient and sustainable AI (Spanish).
 
 ## Related lists
 
