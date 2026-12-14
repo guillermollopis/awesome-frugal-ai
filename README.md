@@ -47,7 +47,7 @@ Most carbon figures for AI use are estimates built from energy models and grid f
 - [Cloud Carbon Footprint](https://www.cloudcarbonfootprint.org/) - Open-source tool estimating energy and emissions of cloud usage, including GPU instances.
 - [Scaphandre](https://github.com/hubblo-org/scaphandre) - Agent that reports per-process power consumption on servers.
 - [Kepler](https://github.com/sustainable-computing-io/kepler) - Kubernetes component that reports per-pod energy use.
-- [SAEF (SOMA AI Emission Factors)](https://github.com/guillermollopis/soma-ai-emission-factors) - Open dataset of per-token energy and CO2e estimate factors for commercial AI models, for Scope 3 inventories.
+- [SAEF (SOMA AI Emission Factors)](https://github.com/guillermollopis/soma-ai-emission-factors) - Versioned dataset of estimated per-token energy and CO2e factors for commercial AI models by model class and region. Free for non-commercial use; each release becomes CC BY 4.0 six months after publication.
 - [Frugal LLM Index](https://somaai.earth/ai-footprint/most-frugal-llms) - Ranking of language models by estimated energy, carbon and list-price cost per task.
 - [Electricity Maps](https://www.electricitymaps.com/) - Grid carbon-intensity data used by many carbon estimators.
 
